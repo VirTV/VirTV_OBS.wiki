@@ -10,3 +10,6 @@
 * [Setting up displays](Setting-up-displays)
 * [Setting up a logo](Setting-up-a-logo)
 * [Setting up a background](Setting-up-a-background)
+* [Using a Virtual Set](Using-a-Virtual-Set)
+
+### [Tips and tricks](Tips-and-tricks)
