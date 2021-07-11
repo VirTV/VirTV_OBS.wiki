@@ -1,10 +1,6 @@
-# Table Of Contents
-
 ### [Home](Home)
-
-### [System requirements](System-requirements)
-
-### [Required programs](Required-programs)
+* [Required programs](Required-programs)
+* [System requirements](System-requirements)
 
 ### VirTV Virtual Sets
 * [Installing a Virtual Set](Installing-a-Virtual-Set)
