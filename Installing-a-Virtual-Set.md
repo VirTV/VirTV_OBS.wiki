@@ -15,7 +15,7 @@ After you unzip the downloaded archive you'll see the following:
 
 	![img](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/Installing-a-Virtual-Set/save_file.png)
 
-## Install a Virtual Set
+## Import a Virtual Set
 
 * Start the OBS Studio.
 
