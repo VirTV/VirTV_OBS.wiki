@@ -1,4 +1,4 @@
-Our virtual sets rely on several programs in order to work:
+Our virtual sets rely on the following programs in order to work:
 * OBS Studio
 * StreamFX plugin for the OBS Studio
 
