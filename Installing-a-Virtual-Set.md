@@ -31,8 +31,12 @@ After you unzip the downloaded archive you'll see the following:
 
 	![img](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/Installing-a-Virtual-Set/opening_virtual_set.png)
 
-* Click on the virtual set to open it. You'll see a message that files are missing. This is supposed to happen - you need to tell OBS Studio where to find media files of your virtual set. For this press "Search Directory...", choose the folder "Virtual_Set_Files" that came with your virtual set, wait for it to find all of the required files and press "Apply".
+* Click on the virtual set to open it. You'll see a message that files are missing. This is supposed to happen - you need to tell OBS Studio where to find media files of your virtual set.
+
+* Press "Search Directory...", choose the "Virtual_Set_Files" folder that came with your virtual set, wait for the program to find all of the required files and press "Apply".
 
 	![img](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/Installing-a-Virtual-Set/searching_virtual_set_files.png)
 
-### You've successfully installed your virtual set!
+* **You've successfully installed your virtual set!**
+
+	![img](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/Installing-a-Virtual-Set/virtual_set_installed.png)
