@@ -3,6 +3,7 @@ Our virtual sets rely on the following programs in order to work:
 * StreamFX plugin for the OBS Studio
 
 OBS Studio is a free, open source program, made for video streaming and video recording.
+
 StreamFX plugin for the OBS Studio is free and open source software that extends the capabilities of the default OBS Studio, allowing users to add great visual effects into their streams and recordings.
 Follow the instructions below on how to install the OBS Studio and the StreamFX plugin.
 
