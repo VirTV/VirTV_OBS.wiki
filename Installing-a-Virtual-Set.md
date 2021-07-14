@@ -1,23 +1,22 @@
-### Downloading a Virtual Set
-* Open our page https://gumroad.com/virtv.
-* Choose your favorite virtual set of the Pro category.
-* Purchase it and download the packed files to your computer and unzip them to a place convenient for you
+### Download a Virtual Set
+* Go to our shop page: https://gumroad.com/virtv
+* Choose and purchase a virtual set that suits you the most
+* Download an archive with the virtual set files to your computer and unzip it to a place convenient for you
 
-### Installing a Virtual Set
-After you unzip the downloaded archive you'll be presented with the following:
-* A file that contains all settings for your downloaded virtual set 
-* A folder with media files that form your downloaded virtual set 
+### Install a Virtual Set
+After you unzip the downloaded archive you'll see the following:
+* A folder called "Virtual_Set_Files" with media files required for your virtual set
+* A save-file containing your virtual set that you'll need to import into the OBS Studio
 
-First you need to start the OBS Studio.
+Now you'll need to start the OBS Studio.
 
 Once inside of the program press "Scene Collection > Import" and the Importer menu will open.
 
-Inside the Importer menu add your Virtual Set's settings file and press "Import"
+Inside the Importer menu Press "Add", choose your virtual set's save-file and press "Import". Your Virtual Set is now imported into the OBS Studio.
 
-(pic)
+Open the "Scene Collection" menu again and inside of it you'll see your virtual set.
 
-Your Virtual Set was imported into your OBS Studio.
+Click on the virtual set to open it. You'll see a message that files are missing. This is supposed to happen - you need to tell OBS Studio where to find media files of your virtual set. For this press "Search Directory...", choose the folder "Virtual_Set_Files" that came with your virtual set, wait for it to find all of the required files and press "Apply".
 
-Open the "Scene Collection" menu again and inside of it you'll see your newly imported virtual set.
+**You've successfully installed your virtual set!**
 
-After you click on the set to open it you'll be faced with a message that some of the files are missing. Don't worry - this is supposed to happen, you need to tell OBS Studio where to find media files of your Virtual Set.
