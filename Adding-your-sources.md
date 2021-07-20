@@ -7,21 +7,15 @@ There are two main ways to add new sources in the OBS Studio:
 
 1. Long method
 	* Press the "+" button in the sources window and choose the type of source that you want to add
-
-	![press_plus]()
-
 	* Give your new source a name (you can change it later)
-	* Set settings of your new source
-
-	![set_source_settings]()
-
+	* Set settings of your new source (the settings will differ depending on the type of the source)
 	* Press "OK"
+
+	![add_source_long](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/adding-your-sources/add_source_long.gif)
 
 ## Important!
 
 We've set up a special folder called **"Your sources"**
-
-![folder_your_sources]()
 
 To ensure that your sources work properly with our virtual set, please move them into the **"Your sources"** folder!
 
