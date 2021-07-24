@@ -50,3 +50,5 @@ Since our Speaker is an actor filmed on a green screen, we'll want to remove the
 
 * Adjust settings for each filter to remove the green screen and color correct your video until you reach the desired result
 * Press **"OK"**
+
+## Positioning Speaker in the Virtual Set
