@@ -4,11 +4,17 @@ We've created a simple system so you can easily attach your media sources to the
 
 * Please make sure that you've added your sources into the OBS Studio and moved them into the **"Your sources"** folder like it was explained at the [Adding your sources](https://github.com/alsergkir/VirTV_OBS/wiki/Adding-your-sources) page
 * In the OBS **Scenes** list open a scene with the name of a virtual set source that you want to set up (Display, Logo, Background or Speaker)
+
+![source_scenes]()
+
 * In the OBS **Sources** list double click on the source that has **"(Link your source here)"** in its name
 
 ![link_display]()
+
 ![link_logo]()
+
 ![link_background]()
+
 ![link_speaker]()
 
 * In the opened window click on the dropdown list called **"Source"**, then find and click on the desirable media source
@@ -21,4 +27,14 @@ We've created a simple system so you can easily attach your media sources to the
 
 After you've linked your source to the appropriate scene it'll automatically adjust its size to fit the proper aspect ratio - you don't need to do anything else here
 
-## Aditional Speaker settings
+## Additional Speaker settings
+
+Since our Speaker is an actor filmed on a green screen, we'll want to remove the green screen and optionally adjust their colors to better fit the virtual set. We've already prepared these filters so you can quickly activate and adjust them:
+
+* In your Speaker setup scene click on the folder that has **"(Remove chromakey, color correct and crop your speaker here)"** in its name (or you can simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
+
+![folder_speaker]()
+
+* Sometimes it's required to crop your actor video if the green screen doesn't cover the whole frame of the video. For this hold the **"ALT"** button on your keyboard, then click and drag the red boxes at the edges of your actor video to perform cropping
+
+	*Remember, if you accidentally do something wrong, for example, move your actor or crop him wrong, you can always revert it by clicking **"Edit > Undo"** or by pressing **"CTRL + Z"** on your keyboard*
