@@ -45,8 +45,8 @@ Sometimes it's required to crop your speaker video if the green screen doesn't c
 
 Since our Speaker is an actor filmed on a green screen, we'll want to remove the green screen and optionally adjust their colors to better fit the virtual set. We've already prepared these filters so you can quickly activate and adjust them:
 
-* Press the ![filters_button](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/filters_button.gif) button to open the list of filters availabe for your speaker
-* Press the ![eye_button](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/eye_button.gif) icon next to the **"Chroma Key"** and **"Color Correction"** filters to turn them on
+* Press the ![filters_button](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/filters_button.png) button to open the list of filters availabe for your speaker
+* Press the ![eye_button](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/eye_button.png) icon next to the **"Chroma Key"** and **"Color Correction"** filters to turn them on
 
 ![speaker_filters](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_filters.gif)
 
