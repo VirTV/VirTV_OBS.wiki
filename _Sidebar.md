@@ -6,7 +6,7 @@
 * [Installing a Virtual Set](Installing-a-Virtual-Set)
 * [Anatomy of a Virtual Set](Anatomy-of-a-Virtual-Set)
 * [Adding your sources](Adding-your-sources)
-* [Setting up a speaker](Setting-up-a-speaker)
+* [Setting up sources](Setting-up-sources)
 * [Setting up a logo](Setting-up-a-logo)
 * [Setting up displays](Setting-up-displays)
 * [Setting up a background](Setting-up-a-background)
