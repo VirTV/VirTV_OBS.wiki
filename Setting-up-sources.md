@@ -7,9 +7,11 @@ We've created a simple system so you can easily attach your media sources to the
 * In the OSB **Sources** list double click on the source that has **"(Link your source here)"** in its name
 * In the opened window click on the dropdown list called **"Source"**, then find and click on the desirable media source
 
-	*Take a note that in the Sources dropdown list you'll see a list of all sources that exist in your current OBS Scene collection. We advise to name your media sources starting with numbers or capital letter - that'll ensure that your media sources appear at the top of the list!*
+	*Take a note that in the Sources dropdown list you'll see a list of all sources that exist in your current OBS Scene collection. We advise to name your media sources starting with a number or a capital letter - that'll ensure that your media sources appear at the top of the list!*
 
 * Press **"OK"**
 
 ![source_setup]()
+
+
 
