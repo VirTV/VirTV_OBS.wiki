@@ -29,12 +29,24 @@ After you've linked your source to the appropriate scene it'll automatically adj
 
 ## Additional Speaker settings
 
-Since our Speaker is an actor filmed on a green screen, we'll want to remove the green screen and optionally adjust their colors to better fit the virtual set. We've already prepared these filters so you can quickly activate and adjust them:
-
-* In your Speaker setup scene click on the folder that has **"(Remove chromakey, color correct and crop your speaker here)"** in its name (or you can simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
+First, In your Speaker setup scene click on the folder that has **"(Remove chromakey, color correct and crop your speaker here)"** in its name (or you can simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
 
 ![folder_speaker]()
 
-* Sometimes it's required to crop your actor video if the green screen doesn't cover the whole frame of the video. For this hold the **"ALT"** button on your keyboard, then click and drag the red boxes at the edges of your actor video to perform cropping
+Sometimes it's required to crop your speaker video if the green screen doesn't cover the whole frame of the video:
 
-	*Remember, if you accidentally do something wrong, for example, move your actor or crop him wrong, you can always revert it by clicking **"Edit > Undo"** or by pressing **"CTRL + Z"** on your keyboard*
+* Hold the **"ALT"** button on your keyboard, then click and drag the red boxes at the edges of your speaker video to perform cropping
+
+	*Remember, if you accidentally do something wrong, for example, move your actor away or crop them wrong, you can always revert it by clicking **"Edit > Undo"** or by pressing **"CTRL + Z"** on your keyboard*
+
+![speaker_crop]()
+
+Since our Speaker is an actor filmed on a green screen, we'll want to remove the green screen and optionally adjust their colors to better fit the virtual set. We've already prepared these filters so you can quickly activate and adjust them:
+
+* Press the **"Filters"** button to open the list of filters availabe for your speaker
+
+![filters_button]()
+
+* Press the **"Eye"** icon next to the **"Chroma Key"** and **"Color Correction"** filters to turn them on
+* Adjust settings for each filter to remove the green screen and color correct your video until you reach the desired result
+* Press **"OK"**
