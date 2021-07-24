@@ -8,3 +8,7 @@ We've created a simple system so you can easily attach your media sources to the
 * In the opened window click on the dropdown list called **"Source"**
 * Find and click on the desirable media source
 * Press **"OK"**
+
+![source_setup]()
+
+Unfortunately, in the Sources dropdown list you'll see a list of all sources that exist in your current OBS Scene collection. We advise to name your media sources starting with numbers or capital letter - that'll ensure that your media sources appear at the top of the list!
