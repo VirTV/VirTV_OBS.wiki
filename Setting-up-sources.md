@@ -39,7 +39,7 @@ Sometimes it's required to crop your speaker video if the green screen doesn't c
 
 * Hold the **"ALT"** button on your keyboard, then click and drag the red boxes at the edges of your speaker video to perform cropping
 
-	*Remember, if you accidentally do something wrong, for example, move your actor away or crop them wrong, you can always revert it by clicking **"Edit > Undo"** or by pressing **"CTRL + Z"** on your keyboard*
+	*Remember, if you accidentally make a mistake, for example, move your actor away or crop them wrong, you can always revert it by clicking **"Edit > Undo"** or by pressing **"CTRL + Z"** on your keyboard*
 
 ![speaker_crop](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_crop.gif)
 
