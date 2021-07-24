@@ -29,7 +29,7 @@ We've created a simple system so you can easily attach your media sources to the
 After you've linked your source to the appropriate scene it'll automatically adjust its size to fit the proper aspect ratio - you don't need to do anything else here
 
 
-## Additional Speaker settings
+## Additional Speaker setup
 
 First, in your Speaker setup scene click on the folder that has **"(Remove chromakey, color correct and crop your speaker here)"** in its name (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
 
@@ -61,6 +61,6 @@ Because every speaker video is different, it's usually required to adjust the po
 * Choose the scene where you want to adjust the position of the speaker
 * Click on the on the ![speaker_move_source]() source (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
 * Click and drag the red boxes at the edges of your speaker to change their size
-* Click and drag the speaker to move then in the scene
+* Click and drag the speaker to move them into a desired position
 
 ![speaker_move]()
