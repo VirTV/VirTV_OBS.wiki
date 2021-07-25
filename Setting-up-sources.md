@@ -56,7 +56,7 @@ Since our Speaker is an actor filmed on a green screen, we'll want to remove the
 
 Because every speaker video is different, it's usually required to adjust the position of the speaker at every scene:
 
-* Choose the scene where you want to adjust the position of the speaker
+* Choose a scene where you want to adjust the position of the speaker
 * Click on the ![speaker_move_source](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_move_source.png) source (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
 * Click and drag the red squares at the edges of your speaker to change their size
 * Click and drag the speaker to move them into a desired position
