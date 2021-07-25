@@ -35,7 +35,7 @@ First, in your Speaker setup scene click on the ![folder_speaker](https://github
 
 Sometimes it's required to crop your speaker video if the green screen doesn't cover the whole frame of the video:
 
-* Hold the **"ALT"** button on your keyboard, then click and drag the red squares at the edges of your speaker video to perform cropping
+* Hold down the **"ALT"** button on your keyboard, then click and drag the red squares at the edges of your speaker video to perform cropping
 
 	![speaker_crop](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_crop.gif)
 
