@@ -37,7 +37,7 @@ First, in your Speaker setup scene click on the folder that has **"(Remove chrom
 
 Sometimes it's required to crop your speaker video if the green screen doesn't cover the whole frame of the video:
 
-* Hold the **"ALT"** button on your keyboard, then click and drag the red boxes at the edges of your speaker video to perform cropping
+* Hold the **"ALT"** button on your keyboard, then click and drag the red squares at the edges of your speaker video to perform cropping
 
 	*Remember, if you accidentally make a mistake, for example, move your actor away or crop them wrong, you can always revert it by clicking **"Edit > Undo"** or by pressing **"CTRL + Z"** on your keyboard*
 
@@ -59,8 +59,8 @@ Since our Speaker is an actor filmed on a green screen, we'll want to remove the
 Because every speaker video is different, it's usually required to adjust the position of the speaker at every scene:
 
 * Choose the scene where you want to adjust the position of the speaker
-* Click on the on the ![speaker_move_source](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_move_source.png) source (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
-* Click and drag the red boxes at the edges of your speaker to change their size
+* Click on the ![speaker_move_source](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_move_source.png) source (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
+* Click and drag the red squares at the edges of your speaker to change their size
 * Click and drag the speaker to move them into a desired position
 
 ![speaker_move](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/speaker_move.gif)
