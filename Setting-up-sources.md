@@ -31,9 +31,7 @@ After you've linked your source to the appropriate scene it'll automatically adj
 
 ## Additional Speaker setup
 
-First, in your Speaker setup scene click on the folder that has **"(Remove chromakey, color correct and crop your speaker here)"** in its name (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker
-
-![folder_speaker](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/folder_speaker.png)
+First, in your Speaker setup scene click on the ![folder_speaker](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/setting-up-sources/folder_speaker.png) source (or simply click on the speaker in the preview window) - you'll see a red box appear around your speaker, meaning they're now selected
 
 Sometimes it's required to crop your speaker video if the green screen doesn't cover the whole frame of the video:
 
