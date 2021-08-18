@@ -1,4 +1,4 @@
-### [Introduction](Introduction)
+### [Home](Home)
 * [Required programs](Required-programs)
 * [System requirements](System-requirements)
 
