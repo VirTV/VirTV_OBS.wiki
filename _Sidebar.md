@@ -14,8 +14,8 @@
 
 ### [Found bugs and solutions](Found-bugs-and-solutions)
 
-### [Development prospects](Development-prospects)
-
 ### [Tips and tricks](Tips-and-tricks)
+
+### [Development prospects](Development-prospects)
 
 ### [System requirements](System-requirements)
