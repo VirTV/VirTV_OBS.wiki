@@ -8,3 +8,9 @@ A **virtual set** or a **virtual studio** is a simulated television studio that 
 * You can create various virtual events such as: presentations, performances, concerts, video conferences and any other
 * You can record your virtual events or stream them to social platforms such as: Zoom, Tiktok, YouTube, Facebook, Instagram and any other
 * You can make video calls with remote speakers inside of a virtual set using various platforms such as: Zoom, Skype, What's App, Telegram, SRT, NDI and any other
+
+## What do you need to use a Virtual Set?
+* A computer with OBS Studio installed on it
+* A green screen setup where you'll film your actor
+* A video camera to record your actor
+* A reliable internet connection to stream your video content in real time
