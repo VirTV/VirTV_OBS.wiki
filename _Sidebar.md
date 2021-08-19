@@ -1,21 +1,27 @@
+## General Info
+
 ### [Home](Home)
 
 ### [Comparison with existing solutions](Comparison-with-existing-solutions)
 
+### [Development prospects](Development-prospects)
+
+
+
+## How to use VirTV Virtual Sets for OBS
+
 ### [Required programs](Required-programs)
 
-### [Installing a Virtual Set](Installing-a-Virtual-Set)
+### [Importing a Virtual Set into OBS](Importing-a-Virtual-Set-into-OBS)
 
-### [Adding your sources](Adding-your-sources)
+### [Adding your sources into OBS](Adding-your-sources-into-OBS)
 
-### [Setting up sources](Setting-up-sources)
+### [Connecting your sources with a Virtual Set](Connecting-your-sources-with-a-Virtual-Set)
 
-### [Advised settings for different source types](Advised-settings-for-different-source-types)
+### [Recommended settings for different source types](Recommended-settings-for-different-source-types)
 
 ### [Found bugs and solutions](Found-bugs-and-solutions)
 
 ### [Tips and tricks](Tips-and-tricks)
-
-### [Development prospects](Development-prospects)
 
 ### [System requirements](System-requirements)
