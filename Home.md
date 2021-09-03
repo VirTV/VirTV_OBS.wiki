@@ -3,7 +3,7 @@
 ## What is a Virtual Set?
 A **virtual set** or a **virtual studio** is a simulated television studio that allows to create virtual events by the real-time combination of people and other real objects with computer-generated 3D environments.
 
-![scene_transition_to_filled](https://github.com/alsergkir/VirTV_OBS/blob/main/wiki_images/home/scene_transition_to_filled.jpg)
+![scene_transition_to_filled](https://github.com/VirTV/VirTV_OBS/blob/main/wiki_images/home/scene_transition_to_filled.jpg)
 
 ## What can you do with a Virtual Set?
 * Using virtual sets, you get a simple and affordable opportunity to create professional-grade video content without the use of expensive hardware and software. It is enough to have consumer-grade hardware which is available to everyone
