@@ -1,4 +1,4 @@
-You can find our virtual sets here: https://virtv.gumroad.com
+You can find our virtual sets for OBS here: https://virtv.gumroad.com
 
 --- Our contact info ---
 * Discord server: https://discord.gg/mbrzferhp9
